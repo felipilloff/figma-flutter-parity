@@ -1,0 +1,14 @@
+interface:
+  display_name: Figma a Flutter 1:1
+  short_description: Implementa Flutter y compara cada píxel con Figma
+  default_prompt: Usa $figma-flutter-parity para implementar el frame de Figma en
+    mi app Flutter y medir las diferencias por pantalla y plataforma.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

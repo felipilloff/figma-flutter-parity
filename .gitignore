@@ -1,0 +1,22 @@
+# Entornos de desarrollo
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.dart_tool/
+build/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archivos locales, secretos y exportaciones de diseño
+.env
+.env.*
+*.pem
+*.key
+*.fig
+.parity/
+artifacts/
+diff.png
+report.json
